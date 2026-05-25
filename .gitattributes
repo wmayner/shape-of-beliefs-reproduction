@@ -1,0 +1,2 @@
+data/summary/fig1_subsample.npz filter=lfs diff=lfs merge=lfs -text
+data/summary/fig2_dynamics.npz filter=lfs diff=lfs merge=lfs -text

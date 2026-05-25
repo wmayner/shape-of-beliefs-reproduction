@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Build stamps
+*.stamp
+
+# Big regenerated data files (multi-GB activation caches from 00_sweeps.py).
+# Only specific small caches + the LFS-tracked summary files are committed.
+*.npz
+!data/lfp_probes__seed0.npz
+!data/summary/*.npz
+!cache/*.npz
+
+# Probe weights — only the authors'-pipeline reproduction file is committed.
+*.pt
+!notebook/06_paper_fig3c_via_their_pipeline/linear_probe_layer15.pt

@@ -1,0 +1,24 @@
+[project]
+name = "shape-of-beliefs-reproduction"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "nnsight>=0.6.3",
+    "numpy>=2.4.4",
+    "scikit-learn>=1.8.0",
+    "torch>=2.11.0",
+    "tqdm>=4.67.3",
+    "transformers>=5.6.2",
+]
+
+# Use the CUDA 12.6 PyTorch wheels on Linux (vast.ai 4090 driver supports
+# CUDA up to 12.6); fall through to PyPI on macOS so MPS/CPU still works.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu126", marker = "platform_system == 'Linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

@@ -1,0 +1,133 @@
+### FONTS ─────────────────────────────────────────────────────────────────────
+# Sans-serif stack falls back gracefully across macOS / Linux / CI.
+font.family            : sans-serif
+font.sans-serif        : Helvetica Neue, Helvetica, Arial, Inter, DejaVu Sans, sans-serif
+font.serif             : Charter, Georgia, Times New Roman, DejaVu Serif, serif
+font.monospace         : SF Mono, Menlo, Consolas, DejaVu Sans Mono, monospace
+font.size              : 10
+
+# Math text matches the surrounding sans-serif instead of Computer Modern italics.
+mathtext.fontset       : custom
+mathtext.rm            : sans
+mathtext.it            : sans:italic
+mathtext.bf            : sans:bold
+mathtext.default       : regular
+
+### TEXT ──────────────────────────────────────────────────────────────────────
+# Soft near-black is more legible than pure #000 and reduces eye strain.
+text.color             : 222222
+
+### AXES ──────────────────────────────────────────────────────────────────────
+axes.facecolor         : white
+axes.edgecolor         : 222222
+axes.linewidth         : 0.8
+axes.titlesize         : 11
+axes.titleweight       : bold
+axes.titlepad          : 10
+axes.labelsize         : 10
+axes.labelcolor        : 222222
+axes.labelpad          : 6
+axes.spines.top        : False
+axes.spines.right      : False
+axes.spines.left       : True
+axes.spines.bottom     : True
+axes.axisbelow         : True
+axes.unicode_minus     : True
+axes.xmargin           : 0.02
+axes.ymargin           : 0.05
+axes.formatter.use_mathtext : True
+axes.formatter.limits  : -3, 4
+
+# Color cycle: Okabe–Ito. Colorblind-safe, distinguishable in print, journal-friendly.
+axes.prop_cycle        : cycler('color', ['0072B2', 'E69F00', '009E73', 'D55E00', 'CC79A7', '56B4E9', 'F0E442', '000000'])
+
+### GRID ──────────────────────────────────────────────────────────────────────
+axes.grid              : True
+axes.grid.axis         : both
+axes.grid.which        : major
+grid.color             : E5E5E5
+grid.linestyle         : -
+grid.linewidth         : 0.6
+grid.alpha             : 1.0
+
+### TICKS ─────────────────────────────────────────────────────────────────────
+xtick.direction        : out
+ytick.direction        : out
+xtick.major.size       : 4
+ytick.major.size       : 4
+xtick.major.width      : 0.8
+ytick.major.width      : 0.8
+xtick.minor.size       : 2
+ytick.minor.size       : 2
+xtick.minor.width      : 0.6
+ytick.minor.width      : 0.6
+xtick.labelsize        : 9
+ytick.labelsize        : 9
+xtick.color            : 222222
+ytick.color            : 222222
+xtick.major.pad        : 4
+ytick.major.pad        : 4
+
+### LINES & MARKERS ──────────────────────────────────────────────────────────
+lines.linewidth        : 1.6
+lines.markersize       : 5
+lines.markeredgewidth  : 0
+lines.solid_capstyle   : round
+lines.solid_joinstyle  : round
+lines.antialiased      : True
+
+### PATCHES (bars, hist, etc.) ───────────────────────────────────────────────
+patch.linewidth        : 0.8
+patch.edgecolor        : white
+patch.force_edgecolor  : True
+patch.antialiased      : True
+
+### SCATTER ──────────────────────────────────────────────────────────────────
+scatter.edgecolors     : none
+
+### LEGEND ───────────────────────────────────────────────────────────────────
+legend.frameon         : False
+legend.fontsize        : 9
+legend.title_fontsize  : 9
+legend.borderaxespad   : 0.4
+legend.handlelength    : 1.6
+legend.handletextpad   : 0.6
+legend.labelspacing    : 0.4
+legend.columnspacing   : 1.2
+
+### FIGURE ───────────────────────────────────────────────────────────────────
+# 5.5 × 3.4 ≈ golden ratio at single-column journal width.
+figure.figsize         : 5.5, 3.4
+figure.dpi             : 110
+figure.facecolor       : white
+figure.edgecolor       : white
+figure.titlesize       : 12
+figure.titleweight     : bold
+figure.constrained_layout.use     : True
+figure.constrained_layout.h_pad   : 0.04
+figure.constrained_layout.w_pad   : 0.04
+
+### IMAGES ───────────────────────────────────────────────────────────────────
+image.cmap             : viridis
+image.interpolation    : nearest
+image.origin           : lower
+
+### ERRORBARS ────────────────────────────────────────────────────────────────
+errorbar.capsize       : 2.5
+
+### HISTOGRAM ────────────────────────────────────────────────────────────────
+hist.bins              : auto
+
+### SAVING ───────────────────────────────────────────────────────────────────
+savefig.dpi            : 300
+savefig.format         : pdf
+savefig.bbox           : tight
+savefig.pad_inches     : 0.05
+savefig.transparent    : False
+savefig.facecolor      : white
+
+# Type-42 / SVG-as-text → fonts embed as real glyphs, not vector paths.
+# Result: text stays crisp at any zoom and remains selectable/searchable.
+pdf.fonttype           : 42
+ps.fonttype            : 42
+svg.fonttype           : none
